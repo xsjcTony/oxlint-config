@@ -178,9 +178,6 @@ function typescriptRules(options: ResolvedStylisticOptions): OxlintConfig['rules
       {
         before: false,
         after: true,
-        overrides: {
-          arrow: 'ignore',
-        },
       },
     ],
     'style#js/type-generic-spacing': 'error',
