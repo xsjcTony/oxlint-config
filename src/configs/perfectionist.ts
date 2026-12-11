@@ -18,7 +18,7 @@ function perfectionistRules(options: PerfectionistOptions): OxlintConfig['rules'
 
 
   sortImports.typeImportFirst ??= true
-  sortImports.internalPatternSymbols ??= ['~']
+  sortImports.internalPatternSymbols ??= ['#']
   sortImports.partitionByNewLine ??= true
   sortImports.environment ??= 'node'
 

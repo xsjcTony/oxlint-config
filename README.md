@@ -201,7 +201,7 @@ export default defineConfig({
   perfectionist: {
     sortImports: {
       typeImportFirst: true,
-      internalPatternSymbols: ['~'],
+      internalPatternSymbols: ['#'],
       partitionByNewLine: true,
       environment: 'node',
     },

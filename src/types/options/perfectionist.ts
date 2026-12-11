@@ -13,11 +13,11 @@ export interface PerfectionistOptions extends Pick<GlobalOptions, 'projectType'>
     /**
      * Used for constructing the `internalPattern` regex
      *
-     * For example, `~` will result in the regex /^~(?:[^/]+(?:\/[^/]+)?|\/[^/]+)$/
+     * For example, `#` will result in the regex /^#\/?[^/]+(?:\/[^/]+)*$/
      *
      * @see https://perfectionist.dev/rules/sort-imports#internalpattern
      *
-     * @default ['~']
+     * @default ['#']
      */
     internalPatternSymbols?: string[]
 
