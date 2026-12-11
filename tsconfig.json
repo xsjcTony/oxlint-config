@@ -12,13 +12,6 @@
     "isolatedModules": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "paths": {
-      "~/*": ["./src/*"],
-      "~configs": ["./src/configs/index.ts"],
-      "~configs/*": ["./src/configs/*"],
-      "~types": ["./src/types/index.ts"],
-      "~types/*": ["./src/types/*"],
-    }
   },
   "include": [
     "**/*.ts",

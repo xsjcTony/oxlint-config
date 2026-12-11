@@ -1,4 +1,4 @@
-import type { OptionsFiles } from '~types'
+import type { OptionsFiles } from '#types'
 
 
 export interface TanStackQueryOptions extends OptionsFiles {

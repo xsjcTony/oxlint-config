@@ -1,4 +1,4 @@
-import type { GlobalOptions, OptionsComponentExtensions } from '~/types'
+import type { GlobalOptions, OptionsComponentExtensions } from '#types'
 
 
 export interface TypeScriptOptions extends

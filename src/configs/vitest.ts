@@ -1,6 +1,6 @@
 import type { OxlintConfig } from 'oxlint'
-import type { VitestOptions } from '~types'
-import { GLOB_UNIT_TESTS } from '~/globs'
+import type { VitestOptions } from '#types'
+import { GLOB_UNIT_TESTS } from '#globs'
 
 
 export function composeVitestConfig(options: VitestOptions): OxlintConfig {

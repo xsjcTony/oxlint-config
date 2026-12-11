@@ -4,8 +4,8 @@ import type { OxlintConfig } from 'oxlint'
 /**
  * This file is for configuring the files and directories that should be ignored by Oxlint
  */
-import type { IgnoreOptions } from '~/types'
-import { GLOB_EXCLUDE } from '~/globs'
+import type { IgnoreOptions } from '#types'
+import { GLOB_EXCLUDE } from '#globs'
 
 
 function mergeWithDefaultPatterns(patterns: string[]): string[] {

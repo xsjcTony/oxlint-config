@@ -1,6 +1,6 @@
 import type { OxlintConfig } from 'oxlint'
-import type { TanStackQueryOptions } from '~types'
-import { GLOB_SRC } from '~/globs'
+import type { TanStackQueryOptions } from '#types'
+import { GLOB_SRC } from '#globs'
 
 
 export function composeTanStackQueryConfig(options: TanStackQueryOptions): OxlintConfig {

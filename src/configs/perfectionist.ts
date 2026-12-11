@@ -1,5 +1,5 @@
 import type { OxlintConfig } from 'oxlint'
-import type { PerfectionistOptions } from '~types'
+import type { PerfectionistOptions } from '#types'
 
 
 export function composePerfectionistConfig(options: PerfectionistOptions): OxlintConfig {

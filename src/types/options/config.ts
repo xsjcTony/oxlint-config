@@ -17,7 +17,7 @@ import type {
   UnicornOptions,
   VitestOptions,
   VueOptions,
-} from '~types'
+} from '#types'
 
 
 export interface ConfigOptions extends OptionsComponentExtensions, OptionsIsInEditor {

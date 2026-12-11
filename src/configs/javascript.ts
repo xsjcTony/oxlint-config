@@ -1,7 +1,7 @@
 import type { OxlintConfig } from 'oxlint'
-import type { JavaScriptOptions } from '~types'
+import type { JavaScriptOptions } from '#types'
 import globals from 'globals'
-import { GLOB_SRC, GLOB_SRC_EXT } from '~/globs'
+import { GLOB_SRC, GLOB_SRC_EXT } from '#globs'
 
 
 export function composeJavaScriptConfig(_options: JavaScriptOptions): OxlintConfig {

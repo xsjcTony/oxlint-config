@@ -1,4 +1,4 @@
-import type { OptionsHasTypeScript } from '~types'
+import type { OptionsHasTypeScript } from '#types'
 
 
 export interface UnicornOptions extends OptionsHasTypeScript {}

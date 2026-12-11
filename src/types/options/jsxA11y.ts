@@ -1,4 +1,4 @@
-import type { OptionsFiles } from '~/types'
+import type { OptionsFiles } from '#types'
 
 
 export interface JsxA11yOptions extends OptionsFiles {

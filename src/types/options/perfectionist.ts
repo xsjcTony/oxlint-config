@@ -1,4 +1,4 @@
-import type { GlobalOptions } from '~/types'
+import type { GlobalOptions } from '#types'
 
 
 export interface PerfectionistOptions extends Pick<GlobalOptions, 'projectType'> {

@@ -1,7 +1,7 @@
 // oxlint-disable unicorn#js/prefer-single-call
 
 import type { OxlintConfig } from 'oxlint'
-import type { ConfigOptions } from '~types'
+import type { ConfigOptions } from '#types'
 import { fileURLToPath } from 'node:url'
 import { isPackageExists } from 'local-pkg'
 import {
@@ -21,7 +21,7 @@ import {
   composeVitestConfig,
   composeVueConfig,
   resolveStylisticConfig,
-} from '~configs'
+} from '#configs'
 
 
 export function defineConfig(

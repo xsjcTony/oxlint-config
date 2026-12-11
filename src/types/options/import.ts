@@ -2,7 +2,7 @@ import type {
   OptionsEnableStylistic,
   OptionsHasTypeScript,
   OptionsHasVue,
-} from '~/types'
+} from '#types'
 
 
 export interface ImportOptions extends

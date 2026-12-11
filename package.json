@@ -77,5 +77,10 @@
   "types": "./dist/index.d.mts",
   "exports": {
     ".": "./dist/index.mjs"
+  },
+  "imports": {
+    "#configs": "./src/configs/index.ts",
+    "#types": "./src/types/index.ts",
+    "#*": "./src/*.ts"
   }
 }
