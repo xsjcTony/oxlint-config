@@ -64,9 +64,6 @@ function jsTsSharedRules(options: ResolvedStylisticOptions): OxlintConfig['rules
 
 
   return {
-    'style#js/array-bracket-newline': ['error', 'consistent'],
-    'style#js/array-bracket-spacing': ['error', 'never'],
-    'style#js/array-element-newline': ['error', { consistent: true, multiline: true }],
     'style#js/arrow-parens': ['error', 'as-needed', { requireForBlockBody: true }],
     'style#js/arrow-spacing': ['error', { before: true, after: true }],
     'style#js/block-spacing': ['error', 'always'],
@@ -77,9 +74,7 @@ function jsTsSharedRules(options: ResolvedStylisticOptions): OxlintConfig['rules
     'style#js/computed-property-spacing': ['error', 'never', { enforceForClassMembers: true }],
     'style#js/dot-location': ['error', 'property'],
     'style#js/eol-last': ['error', 'always'],
-    'style#js/function-call-argument-newline': ['error', 'consistent'],
     'style#js/function-call-spacing': ['error', 'never'],
-    'style#js/function-paren-newline': ['error', 'consistent'],
     'style#js/generator-star-spacing': ['error', { before: false, after: true }],
     'style#js/indent': ['error', indent, { SwitchCase: 1, ignoreComments: false }],
     'style#js/jsx-quotes': ['error', 'prefer-double'],
@@ -93,9 +88,9 @@ function jsTsSharedRules(options: ResolvedStylisticOptions): OxlintConfig['rules
         exceptAfterOverload: true,
       },
     ],
+    'style#js/list-style': ['error', { empty: 'never' }],
     'style#js/multiline-ternary': ['error', 'always-multiline'],
     'style#js/new-parens': ['error', 'always'],
-    'style#js/newline-per-chained-call': ['error', { ignoreChainWithDepth: 3 }],
     'style#js/no-extra-parens': [
       'error',
       'all',
@@ -115,7 +110,6 @@ function jsTsSharedRules(options: ResolvedStylisticOptions): OxlintConfig['rules
     'style#js/no-trailing-spaces': ['error', { ignoreComments: false, skipBlankLines: false }],
     'style#js/no-whitespace-before-property': 'error',
     'style#js/nonblock-statement-body-position': ['error', 'below'],
-    'style#js/object-curly-spacing': ['error', 'always', { emptyObjects: 'never' }],
     'style#js/one-var-declaration-per-line': ['error', 'always'],
     'style#js/operator-linebreak': ['error', 'before', { overrides: { '=': 'ignore' } }],
     'style#js/padding-line-between-statements': [
@@ -150,7 +144,6 @@ function jsTsSharedRules(options: ResolvedStylisticOptions): OxlintConfig['rules
     'style#js/indent-binary-ops': ['error', indent],
     'style#js/curly-newline': ['error', { consistent: true }],
 
-    'antfu#js/consistent-list-newline': 'error',
     'antfu#js/top-level-function': 'error',
     'antfu#js/consistent-chaining': ['error', { allowLeadingPropertyAccess: true }],
   }
