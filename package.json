@@ -71,7 +71,7 @@
     "simple-git-hooks": "^2.14.0",
     "tsdown": "^0.23.10",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.1-rc",
     "zx": "^8.8.5"
   },
   "types": "./dist/index.d.mts",
