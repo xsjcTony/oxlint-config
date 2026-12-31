@@ -79,6 +79,7 @@ export function defineConfig(
       ...enableNativePlugin(!!enableTypeScript, 'typescript'),
       ...enableNativePlugin(!!enableReact, 'react'),
       ...enableNativePlugin(!!enableJsxA11y, 'jsx-a11y'),
+      ...enableNativePlugin(!!enableVitest, 'vitest'),
     ],
     jsPlugins: [
       { name: 'eslint#js', specifier: resolveJsPlugin('oxlint-plugin-eslint') },
